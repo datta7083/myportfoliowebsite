@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dattatray Gulakhe | Software Professional</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #c2a35d; /* Professional Gold */
+            --bg-deep: #0a0c10;
+            --surface: #161a22;
+            --text-high: #ffffff;
+            --text-low: #94a3b8;
+            --accent: #3b82f6;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--bg-deep); color: var(--text-high); line-height: 1.6; }
+
+        /* Navigation */
+        nav {
+            position: fixed; top: 0; width: 100%; display: flex; justify-content: space-between; 
+            align-items: center; padding: 1.5rem 5%; background: rgba(10, 12, 16, 0.8);
+            backdrop-filter: blur(10px); z-index: 1000; border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.2rem; letter-spacing: 1px; }
+        .logo svg { width: 35px; height: 35px; fill: var(--primary); }
+
+        /* --- UPDATED HERO SECTION CSS --- */
+        header {
+            min-height: 100vh; /* Changed to min-height for better mobile responsiveness */
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center;
+            padding: 80px 10% 0; /* Added top padding so nav doesn't cover content */
+            background: radial-gradient(circle at 80% 20%, #1e293b 0%, #0a0c10 100%);
+        }
+
+        /* New wrapper to align image and text */
+        .hero-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+
+        /* Profile Image Styling */
+        .profile-img {
+            width: 220px;
+            height: 220px;
+            object-fit: cover; /* Ensures photo doesn't stretch */
+            border-radius: 50%; /* Makes it a circle */
+            border: 3px solid var(--primary); /* Gold border */
+            /* Adds a professional gold glow/shadow */
+            box-shadow: 0 0 30px rgba(194, 163, 93, 0.3);
+            /* Subtle floating animation */
+            animation: floatImage 5s ease-in-out infinite;
+        }
+
+        @keyframes floatImage {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .hero-label { color: var(--primary); font-weight: 600; text-transform: uppercase; letter-spacing: 3px; margin-bottom: 1rem; display: block; }
+        h1 { font-size: clamp(3rem, 8vw, 5rem); line-height: 1.1; margin-bottom: 1.5rem; }
+        .hero-desc { max-width: 600px; color: var(--text-low); font-size: 1.1rem; }
+
+        /* Responsive adjustments for Hero */
+        @media (max-width: 900px) {
+            .hero-wrapper {
+                flex-direction: column-reverse; /* Text on top, image on bottom on mobile */
+                text-align: center;
+                gap: 30px;
+            }
+            .hero-desc { margin: 0 auto; }
+            .profile-img {
+                width: 180px;
+                height: 180px;
+            }
+        }
+        /* -------------------------------- */
+
+
+        /* Sections */
+        .container { max-width: 1200px; margin: 0 auto; padding: 100px 5%; }
+        h2 { font-size: 2.5rem; margin-bottom: 3rem; color: var(--primary); }
+
+        .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; }
+        .pro-card {
+            background: var(--surface); padding: 2.5rem; border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.03); transition: all 0.4s ease;
+        }
+        .pro-card:hover { border-color: var(--primary); transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+
+        .badge { background: rgba(194, 163, 93, 0.1); color: var(--primary); padding: 5px 15px; border-radius: 50px; font-size: 0.8rem; font-weight: 600; margin-bottom: 1rem; display: inline-block; }
+
+        /* Skills */
+        .skills-wrap { display: flex; flex-wrap: wrap; gap: 12px; }
+        .skill-item { background: #1e293b; padding: 10px 20px; border-radius: 12px; font-weight: 500; border: 1px solid rgba(255,255,255,0.05); }
+
+        footer { text-align: center; padding: 50px; border-top: 1px solid rgba(255,255,255,0.05); color: var(--text-low); }
+        
+        .contact-link { color: var(--text-high); text-decoration: none; font-weight: 600; transition: 0.3s; }
+        .contact-link:hover { color: var(--primary); }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+            DG PORTFOLIO
+        </div>
+        <div>
+            <a href="mailto:dattagulakhe93@gmail.com" class="contact-link">Get In Touch</a>
+        </div>
+    </nav>
+
+    <header>
+        <div class="hero-wrapper">
+            <div class="hero-text">
+                <span class="hero-label">Software Professional</span>
+                <h1>Dattatray<br><span style="color: var(--primary)">Gulakhe</span></h1>
+                <p class="hero-desc">
+                    Currently pursuing Master of Computer Applications at SVERI'S College Of Engineering. 
+                    Passionate about building scalable web solutions and mastering software fundamentals.
+                </p>
+            </div>
+            <div class="hero-image-container">
+                 <img src="myprofile.jpg" alt="Dattatray Gulakhe" class="profile-img">
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <section>
+            <h2>Academic Journey</h2>
+            <div class="card-grid">
+                <div class="pro-card">
+                    <span class="badge">Currently Pursuing</span>
+                    <h3>Master of Computer Applications</h3>
+                    <p style="color: var(--primary); margin: 10px 0;">SVERI'S College of Engineering </p>
+                    <p class="hero-desc">Focused on advanced software development and computer fundamentals. Expected completion in 2027.</p>
+                </div>
+                <div class="pro-card">
+                    <span class="badge">Completed</span>
+                    <h3>Bachelor of Computer Science</h3>
+                    <p style="color: var(--primary); margin: 10px 0;">Babasaheb Ambedkar Marathwada University</p>
+                    <p class="hero-desc">Completed undergraduate studies at Shri Shivaji Mahavidyalaya Paranda in 2025.</p>
+                </div>
+            </div>
+        </section>
+
+        <section style="margin-top: 80px;">
+            <h2>Featured Projects</h2>
+            <div class="card-grid">
+                <div class="pro-card">
+                    <span class="badge">Java Full Stack</span>
+                    <h3>Web 360 E-commerce</h3>
+                    <p class="hero-desc">Developed a robust e-commerce platform using Java and designed a responsive UI with HTML</p>
+                </div>
+                <div class="pro-card">
+                    <span class="badge">PHP & MySQL</span>
+                    <h3>Orgaon Mart</h3>
+                    <p class="hero-desc">Engineered a dynamic marketplace platform utilizing PHP and MySQL for data management.</p>
+                </div>
+            </div>
+        </section>
+
+        <section style="margin-top: 80px;">
+            <h2>Core Competencies</h2>
+            <div class="skills-wrap">
+                <div class="skill-item">Java</div>
+                <div class="skill-item">PHP</div>
+                <div class="skill-item">MySQL</div>
+                <div class="skill-item">JavaScript</div>
+                <div class="skill-item">HTML</div>
+                <div class="skill-item">CSS</div>
+                <div class="skill-item">Problem-Solving</div>
+                <div class="skill-item">Teamwork</div>
+            </div>
+        </section>
+
+        <section style="margin-top: 80px; text-align: center;">
+            <div class="pro-card" style="display: inline-block; width: 100%;">
+                <h2>Start a Conversation</h2>
+                <p>📍 Dharashiv, India 413505</p>
+                <p>📧 <a href="mailto:dattagulakhe93@gmail.com" class="contact-link">dattagulakhe93@gmail.com</a></p>
+                <p>📞 <a href="tel:9356828547" class="contact-link">+91 9356828547</a> </p>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Dattatray Gulakhe | Built for Professional Excellence</p>
+    </footer>
+
+</body>
+</html>
